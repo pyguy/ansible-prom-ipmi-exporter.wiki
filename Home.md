@@ -1,6 +1,6 @@
 Welcome to the ansible-prom-ipmi-exporter wiki!
 
-Here is the list of IPMI sensors we took care in our role. (`ipmimonitoring` output)
+Here is a sample list of IPMI sensors we took care in our role. (`ipmimonitoring` output)
 
 ID  | Name             | Type                     | State    | Reading    | Units | Event
 |:---|-----------------------|------------------------------|------------|-----------------|----------|-----------------------------------------|
